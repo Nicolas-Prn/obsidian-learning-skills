@@ -169,8 +169,16 @@ adds nothing for this point; never skip steps 1 and 7.
    as the answer needs.
 2. **Purpose.** What problem this solves in the work at hand, and what it is
    used for in real systems.
-3. **Behaviour before mechanism.** Show what happens on one concrete input
-   (an input → output trace table, a worked case) before stating any rule.
+3. **Behaviour before mechanism — the target first.** Show what happens on
+   one concrete input (an input → output trace table, a worked case) before
+   stating any rule. When the learner must write code that *produces*
+   something (a code generator, a transformation, an algorithm's output),
+   show the **target**: what correct code produces on one concrete input,
+   annotated line by line (what each piece computes, why it comes in that
+   order). Then list what to notice in the target, and derive each line of
+   code from one observation. Cause (the target) before consequence (the
+   code): never give the code, or the fix, before the learner has seen what
+   it must produce.
 4. **One everyday analogy, mapped one-to-one.** Pick it from daily life or
    the learner profile, and state the mapping explicitly ("the comma is
    `||`", "the assembly manual is the grammar"). Keep reusing the same
@@ -202,6 +210,22 @@ adds nothing for this point; never skip steps 1 and 7.
   program (a parser, an algorithm), the learner writes the smallest running
   program first; each concept enters at the moment the code needs it, and
   is explained through what the code does.
+- **Have the learner decompose by hand.** For a computation that composes
+  or recurses (an expression, a recursive function, a pipeline), ask the
+  learner to write it down, on paper or a tablet, as numbered elementary
+  steps (`t1 = b - c`, `t2 = t1 + d`, `a ← t2`), then to map each step to
+  the call or line of code that performs it. Their own decomposition is the
+  bridge between the target and the code; it is the quickest way out of
+  "I understand the principle but cannot write it".
+- **Reviewing code: correct output next to theirs.** When the learner's code
+  is wrong, run it on one concrete input and show its output **next to the
+  expected output**, then explain the gap. Showing only the wrong output,
+  or only the corrected lines, leaves them with a consequence and no cause.
+- **Self-sufficient instructions.** Before asking the learner to write
+  something, give every fact it needs in the same message: the exact types
+  and API (checked against their notes), where it goes in their file, the
+  traps, and how to check the result. The learner must not need a follow-up
+  question to start.
 
 ### Confusion protocol
 

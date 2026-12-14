@@ -221,11 +221,19 @@ adds nothing for this point; never skip steps 1 and 7.
   is wrong, run it on one concrete input and show its output **next to the
   expected output**, then explain the gap. Showing only the wrong output,
   or only the corrected lines, leaves them with a consequence and no cause.
-- **Self-sufficient instructions.** Before asking the learner to write
-  something, give every fact it needs in the same message: the exact types
-  and API (checked against their notes), where it goes in their file, the
-  traps, and how to check the result. The learner must not need a follow-up
-  question to start.
+- **Self-sufficient facts, not a build plan.** Before asking the learner to
+  write something, give every *fact* it needs in the same message: the
+  target, the exact syntax, types and API (checked against their notes), and
+  how to check the result. The learner must not need a follow-up question to
+  start.
+- **The learner designs.** Never hand over a step-by-step plan of *their*
+  code (which method returns what, which line goes where, in which order):
+  following such a plan turns the work into assembling Lego and removes the
+  challenge that makes them learn. Give the goal and the target, ask how
+  they would design it (a sketch, a decomposition, a first version), then
+  review their design: point out what breaks on a concrete input and let
+  them fix it. Give a design element only after they have tried and are
+  stuck on that exact point (see the anti-rabbit-hole rule).
 
 ### Confusion protocol
 
